@@ -1,62 +1,63 @@
 # CinePick
 
-CinePick adalah aplikasi mobile berbasis Flutter yang digunakan untuk mencari dan menjelajahi informasi film. Aplikasi ini memanfaatkan TMDB API untuk mengambil data film dan menampilkannya kepada pengguna.
+CinePick adalah aplikasi mobile berbasis Flutter untuk mencari, menjelajahi, dan memperoleh informasi film serta aktor. Aplikasi ini menggunakan TMDB API sebagai sumber data.
 
 ## Fitur Utama
 
 - Menampilkan daftar film populer.
-- Menampilkan daftar film dengan rating tertinggi.
-- Menyimpan film ke daftar tontonan dan menandai status sudah/belum ditonton.
+- Menampilkan film dengan rating tertinggi.
 - Mencari film berdasarkan judul.
 - Menjelajahi film berdasarkan genre.
-- Menampilkan detail film, termasuk sinopsis, rating, tanggal rilis, dan genre.
-- Menampilkan daftar pemeran film.
-- Menampilkan rekomendasi film serupa.
+- Menampilkan detail film, sinopsis, rating, tanggal rilis, dan genre.
 - Menyimpan dan menghapus film favorit.
+- Mengelola daftar tontonan.
+- **Menampilkan daftar aktor populer.**
+- **Menampilkan detail aktor, biografi, dan daftar film atau serial yang pernah dibintangi.**
 
 ## Teknologi dan Package
 
-- **Flutter** — framework untuk pengembangan aplikasi mobile.
-- **Dart** — bahasa pemrograman aplikasi.
-- **TMDB API** — sumber data informasi film.
-- **http** — mengirim permintaan HTTP ke API.
-- **shared_preferences** — menyimpan daftar film favorit secara lokal.
-- **cupertino_icons** — menyediakan ikon bergaya iOS.
+- Flutter
+- Dart
+- TMDB API
+- http
+- shared_preferences
+- cupertino_icons
 
-## Struktur Project
+## Fitur Baru UAS
 
-- `lib/main.dart` — titik awal aplikasi.
-- `lib/movie.dart` — model data film.
-- `lib/movie_service.dart` — layanan pengambilan data dari TMDB API.
-- `lib/cast_member.dart` — model data pemeran.
-- `lib/pages/` — halaman utama, pencarian, detail film, favorit, rating tertinggi, dan daftar tontonan.
-- `lib/services/` — pengelolaan penyimpanan film favorit dan daftar tontonan.
-- `lib/widgets/` — komponen antarmuka yang digunakan kembali.
+Fitur baru yang ditambahkan adalah halaman **Aktor**. Pengguna dapat melihat daftar aktor populer, membuka detail aktor, membaca biografi, serta melihat daftar film dan serial yang pernah dibintangi.
+
+Data aktor diperoleh melalui TMDB API secara asynchronous menggunakan FutureBuilder dengan penanganan loading, error, dan data berhasil dimuat.
 
 ## Persyaratan
 
 - Flutter SDK dan Dart SDK.
 - Visual Studio Code atau editor lain yang mendukung Flutter.
 - Koneksi internet.
-- TMDB API key yang valid.
+- TMDB API Read Access Token.
 
 ## Cara Menjalankan Aplikasi
 
-1. Unduh atau clone repository ini.
-2. Buka folder project melalui terminal atau Visual Studio Code.
-3. Jalankan perintah berikut untuk mengunduh package:
+1. Clone repository ini.
+2. Masuk ke folder project.
+3. Unduh package:
 
    ```bash
    flutter pub get
    ```
 
-4. Konfigurasikan TMDB API key sesuai pengaturan pada source code.
-5. Jalankan aplikasi menggunakan emulator atau perangkat yang terhubung:
+4. Buat file `secrets.json` di folder utama project dengan format:
 
-   ```bash
-   flutter run
+   ```json
+   {
+     "TMDB_ACCESS_TOKEN": "YOUR_TMDB_ACCESS_TOKEN"
+   }
    ```
 
-## Sumber Data
+5. Jalankan aplikasi:
 
-Data film diperoleh melalui [TMDB API](https://developer.themoviedb.org/docs).
+   ```bash
+   flutter run --dart-define-from-file=secrets.json
+   ```
+
+**Catatan:** File `secrets.json`
