@@ -18,17 +18,18 @@ CinePick adalah aplikasi mobile berbasis Flutter yang digunakan untuk mencari, m
 
 Pada versi UAS, CinePick dikembangkan dengan menambahkan tiga fitur baru untuk melengkapi fitur yang telah dibuat pada versi UTS.
 
-#### 1. Rating Tertinggi
+#### 1. Aktor
+
+Fitur ini memungkinkan pengguna melihat daftar aktor populer, membuka halaman detail aktor, membaca biografi, serta melihat daftar film dan serial yang pernah dibintangi. Data aktor diperoleh melalui TMDB API secara asynchronous dengan penanganan loading, error, dan data berhasil dimuat.
+
+#### 2. Rating Tertinggi
 
 Fitur ini menampilkan daftar film dengan rating tertinggi berdasarkan data dari TMDB API. Pengguna dapat menjelajahi film-film dengan penilaian tinggi dan melihat informasi detail film.
 
-#### 2. Daftar Tontonan
+#### 3. Daftar Tontonan
 
 Fitur ini memungkinkan pengguna mengelola daftar film yang ingin ditonton. Pengguna juga dapat mengubah status film menjadi sudah ditonton atau belum ditonton. Data daftar tontonan disimpan secara lokal menggunakan shared_preferences.
 
-#### 3. Aktor
-
-Fitur ini memungkinkan pengguna melihat daftar aktor populer, membuka halaman detail aktor, membaca biografi, serta melihat daftar film dan serial yang pernah dibintangi. Data aktor diperoleh melalui TMDB API secara asynchronous dengan penanganan loading, error, dan data berhasil dimuat.
 
 ## Teknologi dan Package
 
