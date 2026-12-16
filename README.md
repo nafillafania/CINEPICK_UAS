@@ -23,11 +23,11 @@ CinePick adalah aplikasi mobile berbasis Flutter untuk mencari, menjelajahi, dan
 - shared_preferences
 - cupertino_icons
 
-## Fitur Baru UAS
+## Fitur Baru: Aktor
 
-Fitur baru yang ditambahkan adalah halaman **Aktor**. Pengguna dapat melihat daftar aktor populer, membuka detail aktor, membaca biografi, serta melihat daftar film dan serial yang pernah dibintangi.
+Fitur Aktor merupakan salah satu pengembangan pada versi UAS. Pengguna dapat melihat daftar aktor populer, membuka halaman detail aktor, membaca biografi, serta melihat daftar film dan serial yang pernah dibintangi. Halaman detail juga menampilkan informasi aktor seperti tanggal lahir dan tempat lahir jika tersedia.
 
-Data aktor diperoleh melalui TMDB API secara asynchronous menggunakan FutureBuilder dengan penanganan loading, error, dan data berhasil dimuat.
+Data aktor dan kredit film diperoleh melalui TMDB API secara asynchronous. Aplikasi menampilkan indikator loading saat data dimuat, pesan error beserta tombol untuk mencoba kembali jika permintaan gagal, dan pesan apabila data aktor tidak tersedia.
 
 ## Persyaratan
 
