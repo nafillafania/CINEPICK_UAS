@@ -45,7 +45,7 @@ Fitur ini memungkinkan pengguna mengelola daftar film yang ingin ditonton. Pengg
 - Flutter SDK dan Dart SDK.
 - Visual Studio Code atau editor lain yang mendukung Flutter.
 - Koneksi internet.
-- TMDB API Read Access Token.
+- TMDB API Key.
 
 ## Cara Menjalankan Aplikasi
 
@@ -67,21 +67,15 @@ Fitur ini memungkinkan pengguna mengelola daftar film yang ingin ditonton. Pengg
    flutter pub get
    ```
 
-4. Buat file `secrets.json` di folder utama project dengan format:
-
-   ```json
-   {
-     "TMDB_ACCESS_TOKEN": "YOUR_TMDB_ACCESS_TOKEN"
-   }
-   ```
+4. Konfigurasikan TMDB API key sesuai pengaturan pada source code.
 
 5. Jalankan aplikasi menggunakan emulator atau perangkat yang terhubung:
 
    ```bash
-   flutter run --dart-define-from-file=secrets.json
+   flutter run 
    ```
 
-**Catatan:** File `secrets.json` tidak disertakan dalam repository untuk menjaga keamanan API token. Pengguna perlu menggunakan TMDB Access Token milik sendiri.
+**Catatan:** Pengguna perlu menggunakan TMDB Access Token milik sendiri.
 
 ## Sumber Data
 
